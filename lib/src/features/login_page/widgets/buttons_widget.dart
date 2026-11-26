@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/widgets/custom_snack_bars.dart';
 import 'package:flutter_auth_flow/src/features/login_page/providers/login_provider.dart';
@@ -6,6 +5,7 @@ import 'package:flutter_auth_flow/src/features/login_page/widgets/action_button.
 import 'package:flutter_auth_flow/src/features/login_page/widgets/auth_switch_button.dart';
 import 'package:flutter_auth_flow/src/l10n/extension.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ButtonsWidget extends ConsumerWidget {
   const ButtonsWidget(this.dep, {super.key});

@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   testWidgets('renders login form and submits typed credentials', (
@@ -129,7 +129,10 @@ Future<void> _pumpAuthFlow(
     ProviderScope(
       child: MaterialApp(
         locale: const Locale('cs'),
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
         supportedLocales: AppLocalizations.supportedLocales,
         home: FlutterAuthFlow(harness.dependencies, state: state),
       ),

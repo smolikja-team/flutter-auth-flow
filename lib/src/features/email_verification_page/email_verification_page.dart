@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/widgets/main_scaffold.dart';
 import 'package:flutter_auth_flow/src/features/email_verification_page/email_verification_page_content.dart';
 import 'package:flutter_auth_flow/src/features/email_verification_page/providers/email_verification_provider.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EmailVerificationPage extends ConsumerWidget {
   const EmailVerificationPage(this.dep, {super.key});

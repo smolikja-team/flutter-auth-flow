@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/widgets/title_text_widget.dart';
 import 'package:flutter_auth_flow/src/features/login_page/providers/login_provider.dart';
@@ -11,6 +10,7 @@ import 'package:flutter_auth_flow/src/features/login_page/widgets/reset_password
 import 'package:flutter_auth_flow/src/features/login_page/widgets/tapable_text_widget.dart';
 import 'package:flutter_auth_flow/src/l10n/extension.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LoginPageContent extends ConsumerStatefulWidget {
   const LoginPageContent(this.dep, {super.key});
@@ -47,9 +47,8 @@ class _LoginPageContentState extends ConsumerState<LoginPageContent> {
           text: isTypeLogin
               ? context.l10n.auth_title_login
               : context.l10n.auth_title_register,
-          style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-            color: widget.dep.colorOnPrimary,
-          ),
+          style: Theme.of(context).textTheme.headlineMedium
+              ?.copyWith(color: widget.dep.colorOnPrimary),
         ),
         _kSpacerHeight32,
         EmailInputWidget(widget.dep),

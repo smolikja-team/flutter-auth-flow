@@ -1,5 +1,4 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/text_styles/text_styles.dart';
 import 'package:flutter_auth_flow/src/core/widgets/title_text_widget.dart';
@@ -7,6 +6,7 @@ import 'package:flutter_auth_flow/src/features/login_page/providers/login_provid
 import 'package:flutter_auth_flow/src/features/login_page/widgets/auth_text_field_widget.dart';
 import 'package:flutter_auth_flow/src/l10n/extension.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PassInputWidget extends ConsumerStatefulWidget {
   const PassInputWidget(this.dep, {required this.isConfirming, super.key});

@@ -33,7 +33,9 @@ dependencies:
 
 ### Setup Localization
 
-Add Flutter Auth Flow's `localizationsDelegates` to your `MaterialApp` and ensure your app's supported locales are also supported by `flutter_auth_flow`.
+Add Flutter Auth Flow's localization `delegate` to your `MaterialApp` (from `package:material_ui`) together with `GlobalMaterialLocalizations.delegates`, and ensure your app's supported locales are also supported by `flutter_auth_flow`.
+
+> The generated `AppLocalizations.localizationsDelegates` lists still contain the legacy `flutter_localizations` delegates, which `material_ui` widgets do not use. Use the single `delegate` instead.
 
 <details>
 <summary>Localization Setup Example</summary>
@@ -41,6 +43,7 @@ Add Flutter Auth Flow's `localizationsDelegates` to your `MaterialApp` and ensur
 ```dart
 import 'package:flutter_auth_flow/flutter_auth_flow.dart'
     as flutter_auth_flow;
+import 'package:material_ui/material_ui.dart';
 
 class App extends StatelessWidget {
   const App({super.key});
@@ -52,15 +55,17 @@ class App extends StatelessWidget {
       localizationsDelegates: _localizationsDelegates,
       supportedLocales: _supportedLocales,
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
       routerConfig: appRouter,
     );
   }
 
   Iterable<LocalizationsDelegate<dynamic>>? get _localizationsDelegates => [
-        ...AppLocalizations.localizationsDelegates,
-        ...flutter_auth_flow.AppLocalizations.localizationsDelegates,
+        AppLocalizations.delegate,
+        flutter_auth_flow.AppLocalizations.delegate,
+        // material_ui Material, Cupertino and Widgets localizations.
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   Iterable<Locale> get _supportedLocales {

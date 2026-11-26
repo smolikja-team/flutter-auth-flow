@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/widgets/custom_outlined_button.dart';
 import 'package:flutter_auth_flow/src/l10n/extension.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AuthSwitchButton extends StatelessWidget {
   const AuthSwitchButton(

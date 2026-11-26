@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/text_styles/text_styles.dart';
 import 'package:flutter_auth_flow/src/core/widgets/title_text_widget.dart';
+import 'package:material_ui/material_ui.dart';
 
 SnackBar errorSnackBar({
   required String message,

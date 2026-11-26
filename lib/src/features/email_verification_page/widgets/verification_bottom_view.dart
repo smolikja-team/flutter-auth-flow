@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_auth_flow/flutter_auth_flow.dart';
 import 'package:flutter_auth_flow/src/core/text_styles/text_styles.dart';
 import 'package:flutter_auth_flow/src/core/widgets/custom_filled_button.dart';
@@ -7,6 +6,7 @@ import 'package:flutter_auth_flow/src/core/widgets/custom_snack_bars.dart';
 import 'package:flutter_auth_flow/src/features/email_verification_page/providers/email_verification_provider.dart';
 import 'package:flutter_auth_flow/src/l10n/extension.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class VerificationBottomView extends ConsumerWidget {
   const VerificationBottomView(this.dep, {super.key});
