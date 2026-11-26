@@ -51,7 +51,8 @@ class LoginNotifier extends Notifier<LoginState> {
       required String email,
       required String password,
       required void Function({String? errorMessage}) onRegisterDone,
-    }) onRegisterPressed, {
+    })
+    onRegisterPressed, {
     required void Function({required String errorMessage}) onError,
     required String passNotMatchingMessage,
   }) {
@@ -94,11 +95,10 @@ class LoginNotifier extends Notifier<LoginState> {
     void Function({
       required String email,
       required String password,
-      required void Function({
-        String? errorMessage,
-        bool? isEmailVerified,
-      }) onLoginDone,
-    }) onLoginPressed, {
+      required void Function({String? errorMessage, bool? isEmailVerified})
+      onLoginDone,
+    })
+    onLoginPressed, {
     required void Function({required String errorMessage}) onError,
     required void Function() onLoggedIn,
   }) {
@@ -148,16 +148,14 @@ class LoginNotifier extends Notifier<LoginState> {
     void Function({
       required String email,
       required void Function({String? errorMessage}) onResetDone,
-    }) onResetPasswordPressed, {
+    })
+    onResetPasswordPressed, {
     required void Function({required String errorMessage}) onError,
   }) {
     onResetPasswordPressed(
       email: state.email,
       onResetDone: ({String? errorMessage}) {
-        _onResetPasswordDone(
-          errorMessage: errorMessage,
-          onError: onError,
-        );
+        _onResetPasswordDone(errorMessage: errorMessage, onError: onError);
       },
     );
   }

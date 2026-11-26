@@ -47,10 +47,7 @@ class FlutterAuthFlowViewState extends ConsumerState<FlutterAuthFlow> {
           end: Offset.zero,
         ).animate(animation);
 
-        return SlideTransition(
-          position: offsetAnimation,
-          child: child,
-        );
+        return SlideTransition(position: offsetAnimation, child: child);
       },
       child: getPage(),
     );

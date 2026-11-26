@@ -47,24 +47,17 @@ class _LoginPageContentState extends ConsumerState<LoginPageContent> {
           text: isTypeLogin
               ? context.l10n.auth_title_login
               : context.l10n.auth_title_register,
-          style: Theme.of(context)
-              .textTheme
-              .headlineMedium
-              ?.copyWith(color: widget.dep.colorOnPrimary),
+          style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+            color: widget.dep.colorOnPrimary,
+          ),
         ),
         _kSpacerHeight32,
         EmailInputWidget(widget.dep),
         _kSpacerHeight16,
-        PassInputWidget(
-          widget.dep,
-          isConfirming: false,
-        ),
+        PassInputWidget(widget.dep, isConfirming: false),
         AuthFlowAnimatedSwitcher(
           child: isTypeLogin
-              ? ResetPasswordActionWidget(
-                  widget.dep,
-                  key: _kResetPasswordKey,
-                )
+              ? ResetPasswordActionWidget(widget.dep, key: _kResetPasswordKey)
               : Container(
                   key: _kConfirmationRegKey,
                   child: ConfirmationRegWidget(widget.dep),

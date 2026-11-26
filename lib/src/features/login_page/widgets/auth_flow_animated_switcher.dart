@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 
 class AuthFlowAnimatedSwitcher extends StatelessWidget {
-  const AuthFlowAnimatedSwitcher({
-    super.key,
-    required this.child,
-  });
+  const AuthFlowAnimatedSwitcher({super.key, required this.child});
 
   final Widget child;
 
@@ -18,14 +15,8 @@ class AuthFlowAnimatedSwitcher extends StatelessWidget {
         return FadeTransition(
           opacity: animation,
           child: ScaleTransition(
-            scale: Tween<double>(
-              begin: 0.95,
-              end: 1.0,
-            ).animate(
-              CurvedAnimation(
-                parent: animation,
-                curve: Curves.easeInOut,
-              ),
+            scale: Tween<double>(begin: 0.95, end: 1.0).animate(
+              CurvedAnimation(parent: animation, curve: Curves.easeInOut),
             ),
             child: child,
           ),

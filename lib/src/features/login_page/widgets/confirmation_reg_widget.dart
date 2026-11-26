@@ -13,10 +13,7 @@ class ConfirmationRegWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        PassInputWidget(
-          dep,
-          isConfirming: true,
-        ),
+        PassInputWidget(dep, isConfirming: true),
         const SizedBox(height: 16.0),
         TapableTextWidget(
           text: context.l10n.auth_title_privacy_policy,

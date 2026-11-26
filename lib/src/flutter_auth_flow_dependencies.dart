@@ -51,8 +51,9 @@ class FlutterAuthFlowDependencies {
     required String email,
     required String password,
     required void Function({String? errorMessage, bool? isEmailVerified})
-        onLoginDone,
-  }) onLoginPressed;
+    onLoginDone,
+  })
+  onLoginPressed;
 
   /// The function that is called when the user presses the register button.
   /// This will register the user.
@@ -62,15 +63,17 @@ class FlutterAuthFlowDependencies {
     required String email,
     required String password,
     required void Function({String? errorMessage}) onRegisterDone,
-  }) onRegisterPressed;
+  })
+  onRegisterPressed;
 
   /// The function that is called when the user presses the check verification button.
   /// This will check if the email is verified.
   /// If the email is verified, the user will be logged in.
   final void Function({
     required void Function({String? errorMessage, bool? isEmailVerified})
-        onCheckDone,
-  }) onCheckVerificationPressed;
+    onCheckDone,
+  })
+  onCheckVerificationPressed;
 
   /// The function that is called when the user presses the resend verification button.
   /// This will resend the email verification.
@@ -78,7 +81,8 @@ class FlutterAuthFlowDependencies {
   /// If the email verification is unsuccessful, the user will be shown an error message.
   final void Function({
     required void Function({String? errorMessage}) onResendDone,
-  }) onResendVerificationPressed;
+  })
+  onResendVerificationPressed;
 
   /// The function that is called when the user presses the log out button.
   /// This will log out the user.
@@ -86,7 +90,8 @@ class FlutterAuthFlowDependencies {
   /// If the log out is unsuccessful, the user will be shown an error message.
   final void Function({
     required void Function({String? errorMessage}) onLogoutDone,
-  }) onLogoutPressed;
+  })
+  onLogoutPressed;
 
   /// The function that is called when the user presses the reset password button.
   /// This will reset the user's password.
@@ -96,7 +101,8 @@ class FlutterAuthFlowDependencies {
   final void Function({
     required String email,
     required void Function({String? errorMessage}) onResetDone,
-  })? onResetPasswordPressed;
+  })?
+  onResetPasswordPressed;
 
   /// The function that is called when the user is logged in.
   final void Function() onLoggedIn;

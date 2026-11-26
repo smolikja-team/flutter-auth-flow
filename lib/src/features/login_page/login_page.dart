@@ -19,14 +19,8 @@ class LoginPage extends ConsumerWidget {
       body: Stack(
         alignment: Alignment.center,
         children: [
-          AbsorbPointer(
-            absorbing: isLoading,
-            child: LoginPageContent(dep),
-          ),
-          if (isLoading)
-            Center(
-              child: dep.activityIndicator,
-            ),
+          AbsorbPointer(absorbing: isLoading, child: LoginPageContent(dep)),
+          if (isLoading) Center(child: dep.activityIndicator),
         ],
       ),
     );

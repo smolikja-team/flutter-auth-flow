@@ -23,10 +23,7 @@ class EmailVerificationPage extends ConsumerWidget {
             absorbing: isLoading,
             child: EmailVerificationPageContent(dep),
           ),
-          if (isLoading)
-            Center(
-              child: dep.activityIndicator,
-            ),
+          if (isLoading) Center(child: dep.activityIndicator),
         ],
       ),
     );

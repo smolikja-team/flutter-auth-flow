@@ -26,9 +26,7 @@ class CustomOutlinedButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(borderRadius),
         ),
         backgroundColor: Colors.transparent,
-        side: BorderSide(
-          color: contentColor,
-        ),
+        side: BorderSide(color: contentColor),
       ),
       child: TitleTextWidget(
         text: title,

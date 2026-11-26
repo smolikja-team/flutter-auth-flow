@@ -16,10 +16,7 @@ void main() {
     expect(find.text(l10n.auth_label_email), findsOneWidget);
     expect(find.text(l10n.auth_label_password), findsOneWidget);
 
-    await tester.enterText(
-      find.byType(TextField).at(0),
-      'user@example.com',
-    );
+    await tester.enterText(find.byType(TextField).at(0), 'user@example.com');
     await tester.enterText(find.byType(TextField).at(1), 'secret123');
     await tester.tap(
       find.widgetWithText(TextButton, l10n.auth_button_action_login),
@@ -71,10 +68,7 @@ void main() {
     final harness = _AuthFlowHarness()..loginEmailVerified = false;
 
     await _pumpAuthFlow(tester, harness);
-    await tester.enterText(
-      find.byType(TextField).at(0),
-      'pending@example.com',
-    );
+    await tester.enterText(find.byType(TextField).at(0), 'pending@example.com');
     await tester.enterText(find.byType(TextField).at(1), 'secret123');
     await tester.tap(
       find.widgetWithText(TextButton, l10n.auth_button_action_login),
@@ -163,8 +157,8 @@ class _AuthFlowHarness {
   String? registerPassword;
   String? resetPasswordEmail;
 
-  late final FlutterAuthFlowDependencies dependencies =
-      FlutterAuthFlowDependencies(
+  late final FlutterAuthFlowDependencies
+  dependencies = FlutterAuthFlowDependencies(
     activityIndicator: const SizedBox(
       key: ValueKey<String>('auth-loading-indicator'),
       width: 24,
@@ -178,54 +172,56 @@ class _AuthFlowHarness {
     onPrivacyPolicyPressed: () {
       privacyPolicyCalls++;
     },
-    onLoginPressed: ({
-      required String email,
-      required String password,
-      required void Function({String? errorMessage, bool? isEmailVerified})
+    onLoginPressed:
+        ({
+          required String email,
+          required String password,
+          required void Function({String? errorMessage, bool? isEmailVerified})
           onLoginDone,
-    }) {
-      loginCalls++;
-      loginEmail = email;
-      loginPassword = password;
-      onLoginDone(isEmailVerified: loginEmailVerified);
-    },
-    onRegisterPressed: ({
-      required String email,
-      required String password,
-      required void Function({String? errorMessage}) onRegisterDone,
-    }) {
-      registerCalls++;
-      registerEmail = email;
-      registerPassword = password;
-      onRegisterDone();
-    },
-    onCheckVerificationPressed: ({
-      required void Function({String? errorMessage, bool? isEmailVerified})
+        }) {
+          loginCalls++;
+          loginEmail = email;
+          loginPassword = password;
+          onLoginDone(isEmailVerified: loginEmailVerified);
+        },
+    onRegisterPressed:
+        ({
+          required String email,
+          required String password,
+          required void Function({String? errorMessage}) onRegisterDone,
+        }) {
+          registerCalls++;
+          registerEmail = email;
+          registerPassword = password;
+          onRegisterDone();
+        },
+    onCheckVerificationPressed:
+        ({
+          required void Function({String? errorMessage, bool? isEmailVerified})
           onCheckDone,
-    }) {
-      checkVerificationCalls++;
-      onCheckDone(isEmailVerified: checkEmailVerified);
-    },
-    onResendVerificationPressed: ({
-      required void Function({String? errorMessage}) onResendDone,
-    }) {
-      resendVerificationCalls++;
-      onResendDone();
-    },
-    onLogoutPressed: ({
-      required void Function({String? errorMessage}) onLogoutDone,
-    }) {
-      logoutCalls++;
-      onLogoutDone();
-    },
-    onResetPasswordPressed: ({
-      required String email,
-      required void Function({String? errorMessage}) onResetDone,
-    }) {
-      resetPasswordCalls++;
-      resetPasswordEmail = email;
-      onResetDone();
-    },
+        }) {
+          checkVerificationCalls++;
+          onCheckDone(isEmailVerified: checkEmailVerified);
+        },
+    onResendVerificationPressed:
+        ({required void Function({String? errorMessage}) onResendDone}) {
+          resendVerificationCalls++;
+          onResendDone();
+        },
+    onLogoutPressed:
+        ({required void Function({String? errorMessage}) onLogoutDone}) {
+          logoutCalls++;
+          onLogoutDone();
+        },
+    onResetPasswordPressed:
+        ({
+          required String email,
+          required void Function({String? errorMessage}) onResetDone,
+        }) {
+          resetPasswordCalls++;
+          resetPasswordEmail = email;
+          onResetDone();
+        },
     onLoggedIn: () {
       loggedInCalls++;
     },

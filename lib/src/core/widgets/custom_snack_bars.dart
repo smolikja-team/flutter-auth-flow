@@ -47,9 +47,7 @@ SnackBar _snackBar({
   return SnackBar(
     content: TitleTextWidget(
       text: message,
-      style: TextStyles.labelLargeBold.copyWith(
-        color: titleColor,
-      ),
+      style: TextStyles.labelLargeBold.copyWith(color: titleColor),
       alignment: Alignment.center,
     ),
     backgroundColor: backgroundColor,

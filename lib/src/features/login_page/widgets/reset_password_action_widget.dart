@@ -28,12 +28,14 @@ class ResetPasswordActionWidget extends ConsumerWidget {
         } else {
           _showResetPasswordDialog(
             context,
-            () => ref.read(loginProvider.notifier).onResetPasswordPressed(
-              dep.onResetPasswordPressed!,
-              onError: ({required String errorMessage}) {
-                _showSnackBar(context, errorMessage: errorMessage);
-              },
-            ),
+            () => ref
+                .read(loginProvider.notifier)
+                .onResetPasswordPressed(
+                  dep.onResetPasswordPressed!,
+                  onError: ({required String errorMessage}) {
+                    _showSnackBar(context, errorMessage: errorMessage);
+                  },
+                ),
           );
         }
       },
@@ -43,11 +45,7 @@ class ResetPasswordActionWidget extends ConsumerWidget {
 
   void _showSnackBar(BuildContext context, {required String errorMessage}) {
     ScaffoldMessenger.of(context).showSnackBar(
-      errorSnackBar(
-        message: errorMessage,
-        context: context,
-        dependencies: dep,
-      ),
+      errorSnackBar(message: errorMessage, context: context, dependencies: dep),
     );
   }
 

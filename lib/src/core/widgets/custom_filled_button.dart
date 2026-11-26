@@ -32,9 +32,7 @@ class CustomFilledButton extends StatelessWidget {
       child: TitleTextWidget(
         text: title,
         alignment: Alignment.center,
-        style: TextStyles.titleMedium.copyWith(
-          color: textColor,
-        ),
+        style: TextStyles.titleMedium.copyWith(color: textColor),
       ),
     );
   }

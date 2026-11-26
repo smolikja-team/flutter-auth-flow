@@ -15,8 +15,9 @@ class VerificationBottomView extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final emailVerificationNotifier =
-        ref.read(emailVerificationProvider.notifier);
+    final emailVerificationNotifier = ref.read(
+      emailVerificationProvider.notifier,
+    );
 
     void showErrorSnackBar({required String errorMessage}) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -69,9 +70,7 @@ class VerificationBottomView extends ConsumerWidget {
         CustomOutlinedButton(
           title: context.l10n.verification_button_resend,
           onPressed: () => emailVerificationNotifier.onActionPressed(
-            ({
-              required void Function({String? errorMessage}) onActionDone,
-            }) =>
+            ({required void Function({String? errorMessage}) onActionDone}) =>
                 dep.onResendVerificationPressed(onResendDone: onActionDone),
             onError: showErrorSnackBar,
             onSuccess: showResendSnackBar,
