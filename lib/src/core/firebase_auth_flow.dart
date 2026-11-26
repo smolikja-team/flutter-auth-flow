@@ -2,9 +2,9 @@ import 'package:firebase_auth_flow/firebase_auth_flow.dart';
 import 'package:firebase_auth_flow/src/core/providers/core_provider.dart';
 import 'package:firebase_auth_flow/src/features/email_verification_page/email_verification_page.dart';
 import 'package:firebase_auth_flow/src/features/login_page/login_page.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FirebaseAuthFlow extends ConsumerStatefulWidget {
   const FirebaseAuthFlow(this.dep, {required this.state, super.key});

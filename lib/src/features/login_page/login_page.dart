@@ -2,8 +2,8 @@ import 'package:firebase_auth_flow/firebase_auth_flow.dart';
 import 'package:firebase_auth_flow/src/core/widgets/main_scaffold.dart';
 import 'package:firebase_auth_flow/src/features/login_page/login_page_content.dart';
 import 'package:firebase_auth_flow/src/features/login_page/providers/login_provider.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LoginPage extends ConsumerWidget {
   const LoginPage(this.dep, {super.key});

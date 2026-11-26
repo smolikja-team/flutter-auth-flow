@@ -1,7 +1,7 @@
 import 'package:firebase_auth_flow/firebase_auth_flow.dart';
 import 'package:firebase_auth_flow/src/core/widgets/custom_filled_button.dart';
 import 'package:firebase_auth_flow/src/l10n/extension.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ActionButton extends StatelessWidget {
   const ActionButton(

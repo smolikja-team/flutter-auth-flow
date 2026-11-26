@@ -5,8 +5,8 @@ import 'package:firebase_auth_flow/src/core/widgets/custom_outlined_button.dart'
 import 'package:firebase_auth_flow/src/core/widgets/custom_snack_bars.dart';
 import 'package:firebase_auth_flow/src/features/email_verification_page/providers/email_verification_provider.dart';
 import 'package:firebase_auth_flow/src/l10n/extension.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class VerificationBottomView extends ConsumerWidget {
   const VerificationBottomView(this.dep, {super.key});

@@ -1,7 +1,7 @@
 import 'package:firebase_auth_flow/firebase_auth_flow.dart';
 import 'package:firebase_auth_flow/src/core/extensions/text_style_extension.dart';
 import 'package:firebase_auth_flow/src/core/text_styles/text_styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AuthTextFieldWidget extends StatelessWidget {
   const AuthTextFieldWidget(

@@ -3,8 +3,8 @@ import 'package:firebase_auth_flow/src/core/widgets/custom_snack_bars.dart';
 import 'package:firebase_auth_flow/src/features/login_page/providers/login_provider.dart';
 import 'package:firebase_auth_flow/src/features/login_page/widgets/action_button.dart';
 import 'package:firebase_auth_flow/src/features/login_page/widgets/auth_switch_button.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ButtonsWidget extends ConsumerWidget {
   const ButtonsWidget(this.dep, {super.key});
