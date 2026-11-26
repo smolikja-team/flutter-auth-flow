@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'core_state.dart';
@@ -9,136 +9,271 @@ part of 'core_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$CoreState {
-  FirebaseAuthFlowState get flowState => throw _privateConstructorUsedError;
 
-  /// Create a copy of CoreState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CoreStateCopyWith<CoreState> get copyWith =>
-      throw _privateConstructorUsedError;
+ FirebaseAuthFlowState get flowState;
+/// Create a copy of CoreState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CoreStateCopyWith<CoreState> get copyWith => _$CoreStateCopyWithImpl<CoreState>(this as CoreState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as CoreState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CoreState&&(identical(other.flowState, _this.flowState) || other.flowState == _this.flowState));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as CoreState;
+  return Object.hash(runtimeType,_this.flowState);
+}
+
+@override
+String toString() {
+  final _this = this as CoreState;
+  return 'CoreState(flowState: ${_this.flowState})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CoreStateCopyWith<$Res> {
-  factory $CoreStateCopyWith(CoreState value, $Res Function(CoreState) then) =
-      _$CoreStateCopyWithImpl<$Res, CoreState>;
-  @useResult
-  $Res call({FirebaseAuthFlowState flowState});
-}
+abstract mixin class $CoreStateCopyWith<$Res>  {
+  factory $CoreStateCopyWith(CoreState value, $Res Function(CoreState) _then) = _$CoreStateCopyWithImpl;
+@useResult
+$Res call({
+ FirebaseAuthFlowState flowState
+});
 
+
+
+
+}
 /// @nodoc
-class _$CoreStateCopyWithImpl<$Res, $Val extends CoreState>
+class _$CoreStateCopyWithImpl<$Res>
     implements $CoreStateCopyWith<$Res> {
-  _$CoreStateCopyWithImpl(this._value, this._then);
+  _$CoreStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CoreState _self;
+  final $Res Function(CoreState) _then;
 
-  /// Create a copy of CoreState
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? flowState = null,
-  }) {
-    return _then(_value.copyWith(
-      flowState: null == flowState
-          ? _value.flowState
-          : flowState // ignore: cast_nullable_to_non_nullable
-              as FirebaseAuthFlowState,
-    ) as $Val);
-  }
+/// Create a copy of CoreState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? flowState = null,}) {
+  return _then(CoreState(
+flowState: null == flowState ? _self.flowState : flowState // ignore: cast_nullable_to_non_nullable
+as FirebaseAuthFlowState,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [CoreState].
+extension CoreStatePatterns on CoreState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CoreState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CoreState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CoreState value)  $default,){
+final _that = this;
+switch (_that) {
+case _CoreState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CoreState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CoreState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FirebaseAuthFlowState flowState)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CoreState() when $default != null:
+return $default(_that.flowState);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FirebaseAuthFlowState flowState)  $default,) {final _that = this;
+switch (_that) {
+case _CoreState():
+return $default(_that.flowState);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FirebaseAuthFlowState flowState)?  $default,) {final _that = this;
+switch (_that) {
+case _CoreState() when $default != null:
+return $default(_that.flowState);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$CoreStateImplCopyWith<$Res>
-    implements $CoreStateCopyWith<$Res> {
-  factory _$$CoreStateImplCopyWith(
-          _$CoreStateImpl value, $Res Function(_$CoreStateImpl) then) =
-      __$$CoreStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({FirebaseAuthFlowState flowState});
+
+
+class _CoreState implements CoreState {
+   _CoreState({this.flowState = FirebaseAuthFlowState.login});
+  
+
+@override@JsonKey() final  FirebaseAuthFlowState flowState;
+
+/// Create a copy of CoreState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CoreStateCopyWith<_CoreState> get copyWith => __$CoreStateCopyWithImpl<_CoreState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CoreState&&(identical(other.flowState, flowState) || other.flowState == flowState));
 }
 
-/// @nodoc
-class __$$CoreStateImplCopyWithImpl<$Res>
-    extends _$CoreStateCopyWithImpl<$Res, _$CoreStateImpl>
-    implements _$$CoreStateImplCopyWith<$Res> {
-  __$$CoreStateImplCopyWithImpl(
-      _$CoreStateImpl _value, $Res Function(_$CoreStateImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of CoreState
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? flowState = null,
-  }) {
-    return _then(_$CoreStateImpl(
-      flowState: null == flowState
-          ? _value.flowState
-          : flowState // ignore: cast_nullable_to_non_nullable
-              as FirebaseAuthFlowState,
-    ));
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,flowState);
 }
 
-/// @nodoc
-
-class _$CoreStateImpl implements _CoreState {
-  _$CoreStateImpl({this.flowState = FirebaseAuthFlowState.login});
-
-  @override
-  @JsonKey()
-  final FirebaseAuthFlowState flowState;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'CoreState(flowState: $flowState)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CoreStateImpl &&
-            (identical(other.flowState, flowState) ||
-                other.flowState == flowState));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, flowState);
-
-  /// Create a copy of CoreState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CoreStateImplCopyWith<_$CoreStateImpl> get copyWith =>
-      __$$CoreStateImplCopyWithImpl<_$CoreStateImpl>(this, _$identity);
 }
 
-abstract class _CoreState implements CoreState {
-  factory _CoreState({final FirebaseAuthFlowState flowState}) = _$CoreStateImpl;
 
-  @override
-  FirebaseAuthFlowState get flowState;
-
-  /// Create a copy of CoreState
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CoreStateImplCopyWith<_$CoreStateImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class _$CoreStateCopyWith<$Res> implements $CoreStateCopyWith<$Res> {
+  factory _$CoreStateCopyWith(_CoreState value, $Res Function(_CoreState) _then) = __$CoreStateCopyWithImpl;
+@override @useResult
+$Res call({
+ FirebaseAuthFlowState flowState
+});
+
+
+
+
+}
+/// @nodoc
+class __$CoreStateCopyWithImpl<$Res>
+    implements _$CoreStateCopyWith<$Res> {
+  __$CoreStateCopyWithImpl(this._self, this._then);
+
+  final _CoreState _self;
+  final $Res Function(_CoreState) _then;
+
+/// Create a copy of CoreState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? flowState = null,}) {
+  return _then(_CoreState(
+flowState: null == flowState ? _self.flowState : flowState // ignore: cast_nullable_to_non_nullable
+as FirebaseAuthFlowState,
+  ));
+}
+
+
+}
+
+// dart format on
