@@ -33,8 +33,9 @@ class FirebaseAuthFlowViewState extends ConsumerState<FirebaseAuthFlow> {
     final flowState = ref.watch(coreProvider).flowState;
     final page = switch (flowState) {
       FirebaseAuthFlowState.login => LoginPage(widget.dep),
-      FirebaseAuthFlowState.emailVerification =>
-          EmailVerificationPage(widget.dep),
+      FirebaseAuthFlowState.emailVerification => EmailVerificationPage(
+        widget.dep,
+      ),
     };
 
     return ProviderScope(
@@ -46,10 +47,7 @@ class FirebaseAuthFlowViewState extends ConsumerState<FirebaseAuthFlow> {
             end: Offset.zero,
           ).animate(animation);
 
-          return SlideTransition(
-            position: offsetAnimation,
-            child: child,
-          );
+          return SlideTransition(position: offsetAnimation, child: child);
         },
         child: page,
       ),

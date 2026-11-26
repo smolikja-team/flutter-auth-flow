@@ -18,12 +18,11 @@ class MainScaffold extends StatelessWidget {
         child: Center(
           child: SingleChildScrollView(
             child: Padding(
-              padding:
-                  const EdgeInsets.symmetric(horizontal: 16.0, vertical: 32.0),
-              child: SizedBox(
-                width: 512,
-                child: body,
+              padding: const EdgeInsets.symmetric(
+                horizontal: 16.0,
+                vertical: 32.0,
               ),
+              child: SizedBox(width: 512, child: body),
             ),
           ),
         ),

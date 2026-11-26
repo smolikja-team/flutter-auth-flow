@@ -5,8 +5,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 final emailVerificationProvider =
     NotifierProvider<EmailVerificationNotifier, EmailVerificationState>(
-  EmailVerificationNotifier.new,
-);
+      EmailVerificationNotifier.new,
+    );
 
 class EmailVerificationNotifier extends Notifier<EmailVerificationState> {
   @override
@@ -16,9 +16,8 @@ class EmailVerificationNotifier extends Notifier<EmailVerificationState> {
 
   /// Called when the user presses the action button.
   void onActionPressed(
-    void Function({
-      required void Function({String? errorCode}) onActionDone,
-    }) onActionPressed, {
+    void Function({required void Function({String? errorCode}) onActionDone})
+    onActionPressed, {
     required void Function({required FirebaseAuthFlowError error}) onError,
     required void Function() onSuccess,
   }) {
@@ -57,8 +56,9 @@ class EmailVerificationNotifier extends Notifier<EmailVerificationState> {
   void onCheckVerificationPressed(
     void Function({
       required void Function({String? errorCode, bool? isEmailVerified})
-          onCheckDone,
-    }) onCheckVerificationPressed, {
+      onCheckDone,
+    })
+    onCheckVerificationPressed, {
     required void Function({required FirebaseAuthFlowError error}) onError,
     required void Function() onLoggedIn,
   }) {
@@ -102,9 +102,8 @@ class EmailVerificationNotifier extends Notifier<EmailVerificationState> {
   /// This will log out the user.
   /// If the log out is successful, the user will be redirected to the login page.
   void onLogoutPressed(
-    void Function({
-      required void Function({String? errorCode}) onLogoutDone,
-    }) onLogoutPressed, {
+    void Function({required void Function({String? errorCode}) onLogoutDone})
+    onLogoutPressed, {
     required void Function({required FirebaseAuthFlowError error}) onError,
     required void Function() onLoggedOut,
   }) {

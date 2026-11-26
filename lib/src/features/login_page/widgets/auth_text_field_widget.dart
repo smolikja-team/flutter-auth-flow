@@ -27,18 +27,16 @@ class AuthTextFieldWidget extends StatelessWidget {
 
     final border = OutlineInputBorder(
       borderRadius: BorderRadius.circular(dep.borderRadius),
-      borderSide: const BorderSide(
-        width: 0,
-        style: BorderStyle.none,
-      ),
+      borderSide: const BorderSide(width: 0, style: BorderStyle.none),
     );
 
     final fillColor = dep.colorSecondary;
 
     final style = TextStyles.labelLarge.copyWith(color: dep.colorOnSecondary);
 
-    final cursorColor =
-        dep.colorOnPrimary.withAlpha((dep.disabledOpacity * 255).round());
+    final cursorColor = dep.colorOnPrimary.withAlpha(
+      (dep.disabledOpacity * 255).round(),
+    );
 
     return TextField(
       decoration: InputDecoration(
@@ -57,8 +55,9 @@ class AuthTextFieldWidget extends StatelessWidget {
       cursorOpacityAnimates: true,
       cursorWidth: 1.5,
       onChanged: onChanged,
-      keyboardType:
-          isPassword ? TextInputType.text : TextInputType.emailAddress,
+      keyboardType: isPassword
+          ? TextInputType.text
+          : TextInputType.emailAddress,
     );
   }
 }

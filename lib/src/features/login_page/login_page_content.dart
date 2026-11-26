@@ -34,10 +34,7 @@ class _LoginPageContentState extends ConsumerState<LoginPageContent>
       vsync: this,
     );
 
-    _fadeAnimation = Tween<double>(
-      begin: 0,
-      end: 1,
-    ).animate(
+    _fadeAnimation = Tween<double>(begin: 0, end: 1).animate(
       CurvedAnimation(parent: _animationController, curve: Curves.easeIn),
     );
 
@@ -68,19 +65,15 @@ class _LoginPageContentState extends ConsumerState<LoginPageContent>
       text: isTypeLogin
           ? context.l10n.auth_title_login
           : context.l10n.auth_title_register,
-      style: Theme.of(context)
-          .textTheme
-          .headlineMedium
-          ?.copyWith(color: widget.dep.colorOnPrimary),
+      style: Theme.of(
+        context,
+      ).textTheme.headlineMedium?.copyWith(color: widget.dep.colorOnPrimary),
     );
 
     Widget confirmationRegWidget() {
       return Column(
         children: [
-          PassInputWidget(
-            widget.dep,
-            isConfirming: true,
-          ),
+          PassInputWidget(widget.dep, isConfirming: true),
           _kSpacerHeight16,
           TapabletextWidget(
             text: context.l10n.auth_title_privacy_policy,
@@ -101,14 +94,12 @@ class _LoginPageContentState extends ConsumerState<LoginPageContent>
         _kSpacerHeight32,
         EmailInputWidget(widget.dep),
         _kSpacerHeight16,
-        PassInputWidget(
-          widget.dep,
-          isConfirming: false,
-        ),
+        PassInputWidget(widget.dep, isConfirming: false),
         FadeTransition(
           opacity: _fadeAnimation,
-          child:
-              isTypeLogin ? const SizedBox.shrink() : confirmationRegWidget(),
+          child: isTypeLogin
+              ? const SizedBox.shrink()
+              : confirmationRegWidget(),
         ),
         if (isTypeLogin) const SizedBox(height: 48.0) else _kSpacerHeight32,
         ButtonsWidget(widget.dep),

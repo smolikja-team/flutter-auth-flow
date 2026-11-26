@@ -15,8 +15,9 @@ class VerificationBottomView extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final emailVerificationNotifier =
-        ref.read(emailVerificationProvider.notifier);
+    final emailVerificationNotifier = ref.read(
+      emailVerificationProvider.notifier,
+    );
 
     void showErrorSnackBar({required FirebaseAuthFlowError error}) {
       ScaffoldMessenger.of(context).showSnackBar(

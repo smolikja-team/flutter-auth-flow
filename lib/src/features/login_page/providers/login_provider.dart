@@ -46,7 +46,8 @@ class LoginNotifier extends Notifier<LoginState> {
       required String email,
       required String password,
       required void Function({String? errorCode}) onRegisterDone,
-    }) onRegisterPressed, {
+    })
+    onRegisterPressed, {
     required void Function({required FirebaseAuthFlowError error}) onError,
   }) {
     if (state.password == state.passwordConf) {
@@ -89,8 +90,9 @@ class LoginNotifier extends Notifier<LoginState> {
       required String email,
       required String password,
       required void Function({String? errorCode, bool? isEmailVerified})
-          onLoginDone,
-    }) onLoginPressed, {
+      onLoginDone,
+    })
+    onLoginPressed, {
     required void Function({required FirebaseAuthFlowError error}) onError,
     required void Function() onLoggedIn,
   }) {
