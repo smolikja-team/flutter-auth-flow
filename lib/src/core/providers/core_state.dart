@@ -4,7 +4,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'core_state.freezed.dart';
 
 @freezed
-class CoreState with _$CoreState {
+abstract class CoreState with _$CoreState {
   factory CoreState({
     @Default(FlutterAuthFlowState.login) FlutterAuthFlowState flowState,
   }) = _CoreState;

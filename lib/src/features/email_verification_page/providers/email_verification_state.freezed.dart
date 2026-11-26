@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'email_verification_state.dart';
@@ -9,143 +9,271 @@ part of 'email_verification_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$EmailVerificationState {
-  bool get isLoading => throw _privateConstructorUsedError;
 
-  /// Create a copy of EmailVerificationState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $EmailVerificationStateCopyWith<EmailVerificationState> get copyWith =>
-      throw _privateConstructorUsedError;
+ bool get isLoading;
+/// Create a copy of EmailVerificationState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$EmailVerificationStateCopyWith<EmailVerificationState> get copyWith => _$EmailVerificationStateCopyWithImpl<EmailVerificationState>(this as EmailVerificationState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as EmailVerificationState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmailVerificationState&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as EmailVerificationState;
+  return Object.hash(runtimeType,_this.isLoading);
+}
+
+@override
+String toString() {
+  final _this = this as EmailVerificationState;
+  return 'EmailVerificationState(isLoading: ${_this.isLoading})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EmailVerificationStateCopyWith<$Res> {
-  factory $EmailVerificationStateCopyWith(EmailVerificationState value,
-          $Res Function(EmailVerificationState) then) =
-      _$EmailVerificationStateCopyWithImpl<$Res, EmailVerificationState>;
-  @useResult
-  $Res call({bool isLoading});
-}
+abstract mixin class $EmailVerificationStateCopyWith<$Res>  {
+  factory $EmailVerificationStateCopyWith(EmailVerificationState value, $Res Function(EmailVerificationState) _then) = _$EmailVerificationStateCopyWithImpl;
+@useResult
+$Res call({
+ bool isLoading
+});
 
+
+
+
+}
 /// @nodoc
-class _$EmailVerificationStateCopyWithImpl<$Res,
-        $Val extends EmailVerificationState>
+class _$EmailVerificationStateCopyWithImpl<$Res>
     implements $EmailVerificationStateCopyWith<$Res> {
-  _$EmailVerificationStateCopyWithImpl(this._value, this._then);
+  _$EmailVerificationStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final EmailVerificationState _self;
+  final $Res Function(EmailVerificationState) _then;
 
-  /// Create a copy of EmailVerificationState
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? isLoading = null,
-  }) {
-    return _then(_value.copyWith(
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
-  }
+/// Create a copy of EmailVerificationState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,}) {
+  return _then(EmailVerificationState(
+isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [EmailVerificationState].
+extension EmailVerificationStatePatterns on EmailVerificationState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _EmailVerificationState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EmailVerificationState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _EmailVerificationState value)  $default,){
+final _that = this;
+switch (_that) {
+case _EmailVerificationState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _EmailVerificationState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _EmailVerificationState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EmailVerificationState() when $default != null:
+return $default(_that.isLoading);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading)  $default,) {final _that = this;
+switch (_that) {
+case _EmailVerificationState():
+return $default(_that.isLoading);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading)?  $default,) {final _that = this;
+switch (_that) {
+case _EmailVerificationState() when $default != null:
+return $default(_that.isLoading);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$EmailVerificationStateImplCopyWith<$Res>
-    implements $EmailVerificationStateCopyWith<$Res> {
-  factory _$$EmailVerificationStateImplCopyWith(
-          _$EmailVerificationStateImpl value,
-          $Res Function(_$EmailVerificationStateImpl) then) =
-      __$$EmailVerificationStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({bool isLoading});
+
+
+class _EmailVerificationState implements EmailVerificationState {
+   _EmailVerificationState({this.isLoading = false});
+  
+
+@override@JsonKey() final  bool isLoading;
+
+/// Create a copy of EmailVerificationState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$EmailVerificationStateCopyWith<_EmailVerificationState> get copyWith => __$EmailVerificationStateCopyWithImpl<_EmailVerificationState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmailVerificationState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading));
 }
 
-/// @nodoc
-class __$$EmailVerificationStateImplCopyWithImpl<$Res>
-    extends _$EmailVerificationStateCopyWithImpl<$Res,
-        _$EmailVerificationStateImpl>
-    implements _$$EmailVerificationStateImplCopyWith<$Res> {
-  __$$EmailVerificationStateImplCopyWithImpl(
-      _$EmailVerificationStateImpl _value,
-      $Res Function(_$EmailVerificationStateImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of EmailVerificationState
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? isLoading = null,
-  }) {
-    return _then(_$EmailVerificationStateImpl(
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,isLoading);
 }
 
-/// @nodoc
-
-class _$EmailVerificationStateImpl implements _EmailVerificationState {
-  _$EmailVerificationStateImpl({this.isLoading = false});
-
-  @override
-  @JsonKey()
-  final bool isLoading;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'EmailVerificationState(isLoading: $isLoading)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EmailVerificationStateImpl &&
-            (identical(other.isLoading, isLoading) ||
-                other.isLoading == isLoading));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, isLoading);
-
-  /// Create a copy of EmailVerificationState
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$EmailVerificationStateImplCopyWith<_$EmailVerificationStateImpl>
-      get copyWith => __$$EmailVerificationStateImplCopyWithImpl<
-          _$EmailVerificationStateImpl>(this, _$identity);
 }
 
-abstract class _EmailVerificationState implements EmailVerificationState {
-  factory _EmailVerificationState({final bool isLoading}) =
-      _$EmailVerificationStateImpl;
 
-  @override
-  bool get isLoading;
-
-  /// Create a copy of EmailVerificationState
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$EmailVerificationStateImplCopyWith<_$EmailVerificationStateImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class _$EmailVerificationStateCopyWith<$Res> implements $EmailVerificationStateCopyWith<$Res> {
+  factory _$EmailVerificationStateCopyWith(_EmailVerificationState value, $Res Function(_EmailVerificationState) _then) = __$EmailVerificationStateCopyWithImpl;
+@override @useResult
+$Res call({
+ bool isLoading
+});
+
+
+
+
+}
+/// @nodoc
+class __$EmailVerificationStateCopyWithImpl<$Res>
+    implements _$EmailVerificationStateCopyWith<$Res> {
+  __$EmailVerificationStateCopyWithImpl(this._self, this._then);
+
+  final _EmailVerificationState _self;
+  final $Res Function(_EmailVerificationState) _then;
+
+/// Create a copy of EmailVerificationState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,}) {
+  return _then(_EmailVerificationState(
+isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+// dart format on

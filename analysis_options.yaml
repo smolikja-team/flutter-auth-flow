@@ -1,5 +1,8 @@
 include: package:flutter_lints/flutter.yaml
 
+plugins:
+  riverpod_lint: ^3.2.0
+
 analyzer:
   exclude:
     - "**/*.g.dart"
@@ -7,6 +10,7 @@ analyzer:
     - "**/*.gr.dart"
     - "bricks/**/*.dart"
     - lib/l10n/**
+    - build/**
 
   # See https://dart.dev/guides/language/analysis-options#enabling-additional-type-checks
   # strong-mode:
